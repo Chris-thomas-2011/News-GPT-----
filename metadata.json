@@ -1,0 +1,5 @@
+{
+  "name": "Copy of News GPT",
+  "description": "An automated news aggregator that summarizes content directly from a Google Doc source using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
